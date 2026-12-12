@@ -1,0 +1,20 @@
+# Nmap 7.991 scan initiated Sat Dec 12 11:40:04 2026 as: /usr/lib/nmap/nmap -sS -p- -n --reason -oN lab-001-syn-scan.txt 10.10.10.10
+Nmap scan report for 10.10.10.10
+Host is up, received arp-response (0.0039s latency).
+Not shown: 65523 closed tcp ports (reset)
+PORT      STATE    SERVICE         REASON
+22/tcp    filtered ssh             no-response
+443/tcp   filtered https           no-response
+1514/tcp  filtered fujitsu-dtcns   no-response
+1515/tcp  filtered ifor-protocol   no-response
+8080/tcp  filtered http-proxy      no-response
+8081/tcp  open     blackice-icecap syn-ack ttl 64
+8443/tcp  open     https-alt       syn-ack ttl 64
+9200/tcp  filtered wap-wsp         no-response
+9300/tcp  filtered vrace           no-response
+9443/tcp  filtered tungsten-https  no-response
+55000/tcp filtered unknown         no-response
+65443/tcp filtered unknown         no-response
+MAC Address: [REDACTED] (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Dec 12 11:40:18 2026 -- 1 IP address (1 host up) scanned in 13.90 seconds
